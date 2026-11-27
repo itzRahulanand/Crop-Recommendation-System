@@ -10,12 +10,12 @@
 [![Flask](https://img.shields.io/badge/Flask-2.x-FF6B35?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.x-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org)
 [![XGBoost](https://img.shields.io/badge/XGBoost-1.x-3CADA8?style=for-the-badge)](https://xgboost.readthedocs.io)
-[![Accuracy](https://img.shields.io/badge/Model%20Accuracy-99.32%25-52b788?style=for-the-badge)](https://github.com)
+![Accuracy](https://img.shields.io/badge/Model%20Accuracy-99.32%25-52b788?style=for-the-badge)
 [![License](https://img.shields.io/badge/License-MIT-a78bfa?style=for-the-badge)](LICENSE)
 
 **A precision agriculture platform that recommends the optimal crop based on soil composition and climate data — powered by an ensemble of machine learning models.**
 
-[🚀 Live Demo](#running-locally) · [📊 Model Details](#ml-models) · [📁 Project Structure](#project-structure)
+[🚀 Run Locally](#️-getting-started) · [📊 Model Details](#ml-models) · [📁 Project Structure](#project-structure)
 
 ---
 
@@ -35,21 +35,13 @@ A user enters **7 agronomic parameters** — Nitrogen (N), Phosphorus (P), Potas
 
 ### What makes it stand out
 
-- 🎯 **99.32% validation accuracy** — not a toy model. Trained on 2,200 balanced samples across 22 crop classes.
+- 🎯 **99.32% accuracy on a 440-sample hold-out set**, achieved by benchmarking Random Forest against XGBoost (98.64%) and SVM (96.82%) on 2,200 balanced samples across 22 crop classes.
 - 🛡️ **Smart input validation** — out-of-range values trigger amber inline warnings and a toast notification before the request even reaches the server.
-- 🖥️ **Premium multi-page UI** — a genuine production-quality interface with glassmorphism cards, aurora background animations, scroll-reveal effects, and full mobile responsiveness.
+- 🖥️ **Multi-page responsive UI** — Home, Predict and About pages with glassmorphism cards, background animations and scroll-reveal effects.
 - 📊 **Transparent model reporting** — the About page includes a full breakdown of all 3 trained models with Accuracy, F1, Precision and Recall scores, animated metric bars, hyperparameter tags, and a side-by-side comparison table.
 - ⚡ **Instant predictions** — a lightweight Flask REST API (`POST /api/predict`) serves predictions with no page reloads, making integration straightforward.
 
 EcoHarvest is designed to show that machine learning is not just a backend task — the quality of the user interface, the robustness of data validation, and the transparency of model reporting are equally important in delivering a trustworthy AI product.
-
----
-
-## 🖼️ Screenshots
-
-| Home Page | Prediction Engine | About & Model Details |
-|---|---|---|
-| Hero section with animated orb, stats bar, and feature grid | Two-panel form with real-time field validation and live result card | ML model comparison with animated metric bars and comparison table |
 
 ---
 
@@ -109,7 +101,7 @@ Three models were trained and evaluated on an 80/20 train-test split with `Stand
 ## 🗂️ Project Structure
 
 ```
-pbl/
+Crop-Recommendation-System/
 ├── app.py                      # Flask application — routes & prediction API
 ├── train_model.py              # ML training script — benchmarks 3 models, saves champion
 ├── Crop_recommendation.csv     # Dataset (2,200 samples, 22 crop classes)
@@ -143,8 +135,8 @@ pbl/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/ecoharvest.git
-cd ecoharvest
+git clone https://github.com/itzRahulanand/Crop-Recommendation-System.git
+cd Crop-Recommendation-System
 ```
 
 ### 2. Install dependencies
@@ -253,7 +245,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 <div align="center">
 
-Made with 🌱 by [Rahul Anand](https://github.com/your-username)
+Made with 🌱 by [Rahul Anand](https://github.com/itzRahulanand)
 
 *EcoHarvest — Growing intelligence, one prediction at a time.*
 
